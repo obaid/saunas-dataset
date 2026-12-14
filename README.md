@@ -47,7 +47,7 @@ This dataset lists public saunas, bathhouses (banya, Korean spa, Japanese sento-
 | `osm_id` | OSM element id | 590 |
 | `osm_url` | Link to the element on openstreetmap.org | 590 |
 | `listing_url` | The listing's page on the directory site | 590 |
-| `city_url` | The city page on the directory site (cities with 3+ listings have their own page) | 185 |
+| `city_url` | The city page on the directory site (cities with 3+ listings have their own page) | 186 |
 
 Empty cells mean the tag isn't present in OpenStreetMap yet. Multi-value fields are semicolon-separated in the CSV and plain values in the GeoJSON.
 
